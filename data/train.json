@@ -1,0 +1,12 @@
+[
+    {
+        "instruction": "Convert to SQL",
+        "input": "Get all users",
+        "output": "SELECT * FROM users;"
+    },
+    {
+        "instruction": "Explain SQL",
+        "input": "SELECT * FROM orders;",
+        "output": "This query retrieves all records from the orders table."
+    }
+]
